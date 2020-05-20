@@ -1,0 +1,55 @@
+
+=General=
+
+==How to get the tabs back==
+
+==hardware (threads, ram etc)==
+==Which encoder/settings should I use?==
+==Titles Font limitations==
+		https://github.com/OpenShot/openshot-qt/issues/3462
+		install Ubuntu and Bitstream Vera Sans	https://www.dafont.com/bitstream_vera_sans.font
+===Blender===
+	: >2.8 required
+		Only 1 font + 		Asian languages	https://github.com/OpenShot/openshot-qt/issues/3269
+		<OpnShot 2.44: Blender owngrade to Blender 2.78 - 2.79b to use with OpenShot 2.4.4 release
+		
+		Inkscape	Flowroot text 
+				font issues (see above)
+				
+==How to get latest daily?==
+	large resolutions: render issues??: N3WWN https://github.com/OpenShot/openshot-qt/issues/960
+	
+	
+
+=Linux=
+==Blender==
+: needs relative  path For 
+		dr0i "Linux I discovered that an absolute path doesn't work - openshot always seems to append the path to blender to your home directory. So, only relative paths (starting from your home directory) are working."
+	
+
+==AppImage limitations==
+	flatpack limitations: No Blender/inkscape	https://github.com/OpenShot/openshot-qt/issues/3296
+						
+	AppImage issues	 No Blender/inkscape? No hardware accelleration?
+					https://github.com/OpenShot/openshot-qt/issues/3036
+	Hardware acceleration
+
+=Windows=
+===Store===		Also, I don't know how OpenShot made it into the Microsoft Store,
+				You need regular blender and openshot to use them together. Third party Store software is running in sandbox.
+				
+			Can't open Inkscape for Titles if Inkscape is installed via the Microsoft Store #3136
+				https://github.com/OpenShot/openshot-qt/issues/3136
+
+==Launch issues==
+
+==Audio issues==
+
+===no sound===
+https://github.com/OpenShot/openshot-qt/issues/3116
+
+===audio popping===	https://github.com/OpenShot/openshot-qt/issues/1069
+	
+==Hardware acceleration issues==
+		test version Sus	https://github.com/OpenShot/openshot-qt/issues/3448
+		general discussion	https://github.com/OpenShot/openshot-qt/issues/3414
