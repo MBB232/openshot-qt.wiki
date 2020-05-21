@@ -4,7 +4,12 @@
 [[FAQ]]
 [[FAQ|link naar FAQ]]
 
+''italic''
+``italic``
+<s>strike</s>
+<rev>test</rev>
 
+<reference/>
 
 [[category:test]]
 [[category:FAQ]]
