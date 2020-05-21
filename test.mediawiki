@@ -1,16 +1,39 @@
 [[TOCalignright]]
 {{:Home}}
+https://www.mediawiki.org/wiki/Help:Formatting#References
 {{:FAQ}}
 [[FAQ]]
 [[FAQ|link naar FAQ]]
+[[:category:FAQ]]
 
+<q>This is a quotation</q>
+
+<!-- This is a comment -->
+
+<u>Underline</u>
+<blockquote>Blockquote</blockquote>
+
+----
+:jumpin
 ''italic''
 ''''italic''''
 <s>strike</s>
 <ref>test</ref>
 
+{| class="wikitable" style="margin-left: auto; margin-right: 0px;"
+| Orange
+| Apple
+|-
+| Bread
+| Pie
+|-
+| Butter
+| Ice cream 
+|}
+
 <references />
 
-
+<ref>test</ref>
+<references />
 [[category:test]]
 [[category:FAQ]]
