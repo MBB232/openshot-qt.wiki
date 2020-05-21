@@ -1,4 +1,10 @@
+[[TOCalignright]]
 {{:Home}}
 {{:FAQ}}
 [[FAQ]]
 [[FAQ|link naar FAQ]]
+
+
+
+[[category:test]]
+[[category:FAQ]]
