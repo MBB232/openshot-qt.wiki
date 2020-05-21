@@ -1,4 +1,4 @@
 {{:Home}}
 {{:FAQ}}
-[FAQ]
-[FAQ|link naar FAQ]
+[[FAQ]]
+[[FAQ|link naar FAQ]]
