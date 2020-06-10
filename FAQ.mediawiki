@@ -2,7 +2,9 @@
 =General=
 
 ===How do I get the tabs back?===
+You can choose either "Simple View" or "Advanced View" from the View > Views menu to restore the interface to a standard layout. You can also right-click over the tool-bar (right to the Big Red Button of export) or over the main menu and choose the dock pane you wish to show/hide from the list.
 https://github.com/OpenShot/openshot-qt/issues/3503
+
 
 ==hardware (threads, ram etc)==
 
@@ -10,7 +12,7 @@ https://github.com/OpenShot/openshot-qt/issues/3503
 You can find a table with theoretically supported hardware decoders here. 
 [https://github.com/OpenShot/libopenshot/blob/develop/doc/HW-ACCEL.md here] 
 However it may vary on a system by system basis. In general Linux has better support then Windows. 
-Hardware accelleration is not availeble in sandboxed versions like app-image and Windows Store editions. 
+Hardware acceleration is not available in sandboxed versions like app-image and Windows Store editions. 
 For more information , see also the discussion under the issues
 https://github.com/OpenShot/openshot-qt/issues/2877
 
@@ -24,14 +26,14 @@ https://github.com/OpenShot/openshot-qt/issues/3102
 ===My video is too HD, how do I improve performance?===
 https://github.com/OpenShot/openshot-qt/issues/960
 
-===Which encoder/settings should I use?===
+===Which encoder/settings should I use? (Todo)===
 
 ==Blender==
 ===Which version do I need?===
 Before 2.44, you need below 2.8
 After OpenShot 2.5, you need 2.8 or above required
 
-===How can I make my own Blender scripts?====
+===How can I make my own Blender scripts?===
 Introduction by Jonathan Thomas  https://www.openshot.org/blog/2010/07/11/behind-scenes-animating-title/
 
 Tutorial by Yann (2012) p http://morere.eu/spip.php?article169
@@ -40,8 +42,8 @@ Tutorial by Yann (2012) p http://morere.eu/spip.php?article169
 Correct, only Bfont is currently supported. It is a bug that other fonts are offered in the interface
 [https://github.com/OpenShot/openshot-qt/issues/3269 issue3269]
 
-===Why can I not render Asian letters?====
-This is a combination of a limit of OpenShot to only support B-Font, and the limit in Blender/ that requires a different font that supports Asian letters, because Bfont does not. 
+===Why can I not render Asian letters?===
+This is a combination of a limit of OpenShot to only support B-Font, and the limit in Blender/ that requires a different font that supports Asian letters, because B-font does not. 
 
 [https://github.com/OpenShot/openshot-qt/issues/3269 'see issue 3269']
 
@@ -85,10 +87,6 @@ When using daily version, it is recommended to disable the auto-save to prevent 
 	
 
 =Linux=
-==Blender==
-dr0i needs relative  path For 
-<blockquote>"Linux I discovered that an absolute path doesn't work - openshot always seems to append the path to blender to your home directory. So, only relative paths (starting from your home directory) are working."</blockquote>
-	
 
 ===AppImage limitations===
 Hardware accelleration is not supported, and connections with Blender and Openshot will not work.  
@@ -97,6 +95,10 @@ Hardware accelleration is not supported, and connections with Blender and Opensh
 ===flatpack limitations=== 
 Hardware accelleration is not supported, and connections with Blender and Openshot will not work. 						
 https://github.com/OpenShot/openshot-qt/issues/3296
+
+==Blender==
+dr0i wrote:  https://github.com/OpenShot/openshot-qt/issues/2550
+<blockquote>"On ubuntu 20 and OpenShot version 2.4.3 and blender 2.78 I discovered that an absolute path doesn't work - openshot always seems to append the path to blender to your home directory. So, only relative paths (starting from your home directory) are working."</blockquote>
 
 =Windows=
 ===Windows Store Issues===
@@ -117,7 +119,7 @@ Probably not. Feel free to give it a try, let us know if things '''do''' work. B
 https://devblogs.microsoft.com/directx/directx-heart-linux/
 
 
-==Audio issues==
+==Audio issues  (Todo)==
 
 ===no sound===
 https://github.com/OpenShot/openshot-qt/issues/3116
