@@ -9,7 +9,21 @@
 		https://github.com/OpenShot/openshot-qt/issues/3462
 		install Ubuntu and Bitstream Vera Sans	https://www.dafont.com/bitstream_vera_sans.font
 ===Blender===
-	: >2.8 required
+====Which version do I need?
+Before 2.44, you need below 2.8
+After OpenShot 2.5, you need 2.8 or above required
+
+====How can I make my own Blender scripts?=====
+Introduction by Jonathan Thomas  https://www.openshot.org/blog/2010/07/11/behind-scenes-animating-title/
+
+Tutorial by Yann (2012) p http://morere.eu/spip.php?article169
+
+====Can I only render in B-Font?====
+Correct, only Bfont is currently supported. It is a bug that other fonts are offered in the interface
+[https://github.com/OpenShot/openshot-qt/issues/3269 issue3269]
+
+====Why can I not render Asian letters?=====
+This is a combination of a limit of 
 		Only 1 font + 		Asian languages	https://github.com/OpenShot/openshot-qt/issues/3269
 		<OpenShot 2.44: Blender downgrade to Blender 2.78 - 2.79b to use with OpenShot 2.4.4 release
 		
@@ -39,11 +53,12 @@
 NB: We are unsure how OpenShot made it into the Microsoft Store, it was probably done by a third party. 
 You need regular Blender and OpenShot to use them together. Third party Store software is running in sandbox.
 The location points to a virtual environment that probably isn't even accessible until Inkscape is launched and it gets mounted from whatever archive/container format the application is distributed in.
-[https://github.com/OpenShot/openshot-qt/issues/3136 issue3136]
 
-[issue3412 https://github.com/OpenShot/openshot-qt/issues/3412]
+[https://github.com/OpenShot/openshot-qt/issues/3136 issue3136]
+[https://github.com/OpenShot/openshot-qt/issues/3412 issue3412]
 
 ==Launch issues==
+[[Windows Launch Issues (cx_Freeze errors)]]
 
 ==Audio issues==
 
