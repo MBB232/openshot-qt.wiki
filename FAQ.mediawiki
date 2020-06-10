@@ -39,7 +39,8 @@
 NB: We are unsure how OpenShot made it into the Microsoft Store, it was probably done by a third party. 
 You need regular Blender and OpenShot to use them together. Third party Store software is running in sandbox.
 The location points to a virtual environment that probably isn't even accessible until Inkscape is launched and it gets mounted from whatever archive/container format the application is distributed in.
-[[https://github.com/OpenShot/openshot-qt/issues/3136|issue3136]]
+[[https://github.com/OpenShot/openshot-qt/issues/3136 issue3136]]
+
 [issue3412 https://github.com/OpenShot/openshot-qt/issues/3412]
 
 ==Launch issues==
